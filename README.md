@@ -29,7 +29,7 @@ O código do trabalho pertence ao cartório e fica em repositórios privados. Ab
 <details>
 <summary>Portal do colaborador</summary>
 
-Feito em Python 3.12, Flask, SQLAlchemy 2 e PostgreSQL (SQLite em desenvolvimento). As telas usam Jinja2, com JavaScript e CSS próprios, sem framework nem etapa de build. No servidor, nginx e systemd.
+Feito em Python 3.12, Flask, SQLAlchemy 2 e PostgreSQL (SQLite em desenvolvimento). As telas usam Jinja2, com JavaScript e CSS próprios, sem framework nem etapa de build.
 
 - Substituiu uma intranet de terceiros. O histórico de chat dela foi importado inteiro, lido em fluxo, com modo de ensaio.
 - O tempo real usa long polling, sem WebSocket, e as consultas esperam sem segurar conexão do banco.
@@ -62,7 +62,7 @@ Feito em Python, Flask, SQLAlchemy 2 e PostgreSQL (SQLite em desenvolvimento), c
 <details>
 <summary>Site institucional</summary>
 
-Feito em Python, Flask e Jinja2, com JavaScript e CSS próprios. No servidor, nginx e systemd. O site é público e o código é privado.
+Feito em Python, Flask e Jinja2, com JavaScript e CSS próprios. O site é público e o código é privado.
 
 - O conteúdo é versionado em código, sem banco de dados: alterar o site é fazer um commit, e a publicação é automática.
 - A busca é própria, em português e sem biblioteca, tolerante a acento e plural, com ranking por peso de campo e autocomplete.

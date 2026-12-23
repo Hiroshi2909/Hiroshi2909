@@ -29,7 +29,7 @@ The code I write at work belongs to the office and lives in private repositories
 <details>
 <summary>Employee portal</summary>
 
-Built with Python 3.12, Flask, SQLAlchemy 2 and PostgreSQL (SQLite in development). The pages use Jinja2 with hand-written JavaScript and CSS, no framework and no build step. On the server, nginx and systemd.
+Built with Python 3.12, Flask, SQLAlchemy 2 and PostgreSQL (SQLite in development). The pages use Jinja2 with hand-written JavaScript and CSS, no framework and no build step.
 
 - It replaced a third-party intranet. That system's chat history was imported in full, read as a stream, with a dry-run mode.
 - Real-time updates use long polling, with no WebSockets, and waiting requests don't hold a database connection.
@@ -62,7 +62,7 @@ Built with Python, Flask, SQLAlchemy 2 and PostgreSQL (SQLite in development), w
 <details>
 <summary>Public website</summary>
 
-Built with Python, Flask and Jinja2, with hand-written JavaScript and CSS. On the server, nginx and systemd. The site is public and the code is private.
+Built with Python, Flask and Jinja2, with hand-written JavaScript and CSS. The site is public and the code is private.
 
 - Content is versioned in code, with no database: changing the site means making a commit, and deploys are automated.
 - The search is my own, in Portuguese and with no library, tolerant of accents and plurals, with field-weighted ranking and autocomplete.
